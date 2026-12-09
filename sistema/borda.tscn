@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://sistema/borda.gd" id="1_borda"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_borda"]
+size = Vector2(12, 64)
+
+[node name="Borda" type="Area2D"]
+monitorable = false
+script = ExtResource("1_borda")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_borda")
+debug_color = Color(0.2, 0.6, 1, 0.4)
